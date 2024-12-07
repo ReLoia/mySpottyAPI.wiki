@@ -28,4 +28,3 @@
 
 ## Additional Resources
 - [Spotify Developer Documentation](https://developer.spotify.com/documentation/)
-- [Spotipy Library](https://spotipy.readthedocs.io/)
