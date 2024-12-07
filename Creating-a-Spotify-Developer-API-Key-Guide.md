@@ -1,5 +1,3 @@
-# Spotify Developer API Key Guide
-
 ## Prerequisites
 - A Spotify account
 
